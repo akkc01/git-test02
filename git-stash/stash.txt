@@ -1,1 +1,2 @@
 This is my stash file before running git stash
+This is without commit running git stashmy stash file 
